@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1c"/>
+      <stop offset="100%" stop-color="#050814"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="50%" stop-color="#d97825"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bgGrad)"/>
+  <rect width="60" height="60" x="2" y="2" rx="12" fill="none" stroke="rgba(217, 120, 37, 0.3)" stroke-width="1.5"/>
+  <!-- Distillation Drop & Flame Crest -->
+  <path d="M32 14 C32 14, 21 27, 21 37 C21 44.18, 25.92 50, 32 50 C38.08 50, 43 44.18, 43 37 C43 27, 32 14, 32 14 Z" fill="url(#goldGrad)" opacity="0.95"/>
+  <path d="M32 23 C32 23, 26 31, 26 37 C26 40.5, 28.5 44, 32 44 C35.5 44, 38 40.5, 38 37 C38 31, 32 23, 32 23 Z" fill="#0a0e1c" opacity="0.45"/>
+  <!-- Inner Flame Heart -->
+  <circle cx="32" cy="38" r="3" fill="#fef3c7" opacity="0.9"/>
+</svg>
